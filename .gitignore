@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.wav
+sunrise-draft.mp4
+sunrise-check-*.png
+HANDOFF.md
